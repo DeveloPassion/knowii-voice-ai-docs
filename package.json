@@ -94,7 +94,7 @@
         "tailwindcss": "4.1.16",
         "tailwindcss-animate": "1.0.7",
         "typescript": "5.9.3",
-        "typescript-eslint": "8.48.0"
+        "typescript-eslint": "8.75.0"
     },
     "optionalDependencies": {
         "postman-code-generators": "1.14.1"
